@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consumer Health Data Privacy Policy · VAMÁV</title>
+<meta name="description" content="How VAMÁV handles consumer health data under Washington, Nevada, and Connecticut law.">
+<link rel="canonical" href="https://vamav.app/consumer-health-data.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#05080f; --navy-2:#070c18; --text:#f0ebe3; --muted:rgba(240,235,227,.72); --hairline:rgba(240,235,227,.1);
+    --orange:#e8720c; --orange-warm:#f0900a; --t-accent:#c96b0e;
+    --border:rgba(232,114,12,.22); --border-strong:rgba(232,114,12,.45); --card:rgba(5,8,15,.55);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Cormorant Garamond",serif;background:var(--navy);color:var(--text);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit}
+  .sky{position:fixed;inset:0;z-index:-2;pointer-events:none;
+    background:
+      radial-gradient(70vw 30vh at 50% 104%,rgba(232,114,12,.1),transparent 72%),
+      linear-gradient(to bottom,var(--navy),var(--navy-2))}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  .mono{font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+
+  nav{display:flex;justify-content:space-between;align-items:center;padding:30px 0}
+  nav .brand{display:block;line-height:0}
+  nav .brand img{width:36px;height:36px;display:block}
+  nav .links{display:flex;gap:28px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+  nav .links a{text-decoration:none}
+  nav .links a:hover,nav .links a[aria-current]{color:var(--text)}
+
+  /* policy body: one readable column */
+  .doc{max-width:720px;margin:0 auto;padding:48px 0 110px}
+  .doc h1{font-weight:300;font-size:clamp(2.1rem,4.6vw,3.2rem);line-height:1.1;margin:0 0 40px;text-wrap:balance}
+  .doc h2{font-weight:300;font-size:clamp(1.8rem,3.6vw,2.4rem);line-height:1.15;margin:72px 0 18px;padding-top:28px;border-top:1px solid var(--border);scroll-margin-top:24px}
+  .doc h2:first-of-type{margin-top:0;padding-top:0;border-top:0}
+  .doc h3{font-weight:500;font-size:1.55rem;line-height:1.2;margin:48px 0 14px;scroll-margin-top:24px}
+  .doc h4{font-weight:500;font-size:1.22rem;line-height:1.25;margin:30px 0 10px;scroll-margin-top:24px}
+  .doc p{margin:0 0 14px}
+  .doc p.meta{margin:0 0 6px}
+  .doc p.meta + p:not(.meta){margin-top:24px}
+  .doc ul{margin:0 0 16px;padding-left:22px}
+  .doc li{margin:0 0 8px}
+  .doc li::marker{color:var(--orange)}
+  .doc a{color:var(--t-accent);text-decoration:underline;text-decoration-color:var(--border-strong);text-underline-offset:3px;overflow-wrap:anywhere}
+  .doc a:hover{color:var(--orange-warm)}
+  .doc .note{border-left:2px solid var(--orange);background:rgba(232,114,12,.06);padding:14px 18px;margin:0 0 18px;border-radius:0 3px 3px 0}
+  .doc .label{font-weight:500;margin:22px 0 8px}
+  .table{overflow-x:auto;margin:6px 0 20px}
+  .doc table{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.45}
+  .doc th{font-family:"DM Mono",monospace;font-weight:400;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--border)}
+  .doc td{vertical-align:top;padding:12px 12px 12px 0;border-bottom:1px solid var(--hairline)}
+
+  footer{padding:60px 0 40px;border-top:1px solid var(--hairline)}
+  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:baseline}
+  .foot a{text-decoration:none;color:var(--muted);margin-right:22px}
+  .foot a:hover{color:var(--text)}
+  .fine{margin-top:28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .fine span{font-size:10px;letter-spacing:.24em}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+
+<div class="wrap">
+  <nav>
+    <a class="brand" href="/" aria-label="VAMÁV home"><img src="/brand/monogram-96.png" alt="" width="36" height="36"></a>
+    <div class="links">
+      <a class="mono" href="/privacy.html">Privacy</a>
+      <a class="mono" href="/consumer-health-data.html">Health data</a>
+      <a class="mono" href="/privacy.html#terms">Terms</a>
+    </div>
+  </nav>
+</div>
+
+<main class="wrap">
+<article class="doc">
+  <h1>Consumer Health Data Privacy Policy</h1>
+  <p class="mono meta">Effective date: September 30, 2026</p>
+  <p class="mono meta">Last updated: November 17, 2026</p>
+  <p>This policy is required by Washington's My Health My Data Act, Nevada Revised Statutes Chapter 603A (SB 370), and Connecticut's consumer health data law. It applies to consumer health data about anyone in those states, and we apply it to every VAMÁV member. It is part of our <a href="/privacy.html">VAMÁV: Privacy Policy and Terms and Conditions</a>.</p>
+  <h3 id="section-1">1. Consumer health data we collect</h3>
+  <ul>
+    <li>How you are arriving (Calm, Stressed, Tired, Anxious, Overwhelmed), goals, and intensity preference</li>
+    <li>Menstrual cycle dates and cycle length, and the cycle phase calculated from them</li>
+    <li>Journal mood, feelings, and notes</li>
+    <li>Emotional-release entries, physical signs, and sleep signs</li>
+    <li>Tags derived from documents you upload, such as goals and cautions (for example "knee · post-op")</li>
+    <li>Wearable data (Oura connected directly; Apple Health, Garmin, and other wearables connected via Sahha AI): sleep, readiness, activity, stress, resilience, heart rate, HRV, workouts, and age and sex from your Oura profile</li>
+    <li>Inferences: daily body read, emotional-release detection, recommendations</li>
+    <li>Activity that can suggest health status, such as completed practices, bookings, and activity tags</li>
+  </ul>
+  <h3 id="section-2">2. Why we collect and use it</h3>
+  <p>Only to provide VAMÁV's features to you: personalizing practices, places, and retreats; your journal and body read; emotional-release detection and cycle phase; calculating an age-adjusted maximum heart rate; and, if you separately connect Claude, providing it with the context described below. This includes Garmin data you authorize through Sahha AI and information derived from that data, where available. We do not use it for advertising or research.</p>
+  <h3 id="section-3">3. Sources</h3>
+  <p>You, your device, Oura (connected directly), and Sahha AI compatible devices and software (with your permission). Claude, if you connect it, writes wellness-context entries into VAMÁV.</p>
+  <h3 id="section-4">4. Who we share it with</h3>
+  <div class="table"><table>
+    <thead><tr><th>Recipient</th><th>Role</th><th>Use of information</th></tr></thead>
+    <tbody>
+      <tr><td>Sahha AI</td><td>Wearable integration provider</td><td>Receives the Garmin and other wearable metrics you authorize and supplies them to VAMÁV.</td></tr>
+      <tr><td>Vercel</td><td>Hosting and serverless functions</td><td>Processes data passing through the app to host and operate it.</td></tr>
+      <tr><td>Supabase</td><td>Database provider</td><td>Stores account data, including stored health data and wearable-derived readings.</td></tr>
+      <tr><td>Upstash</td><td>Older data store</td><td>May hold app state for older accounts, as described in the main Privacy Policy.</td></tr>
+      <tr><td>Anthropic (Claude)</td><td>AI service, only if you separately opt in and connect it</td><td>Receives the state you chose, your goals, your cycle phase, and the journal trends described in the main Privacy Policy, to provide your connected Claude experience. Never receives wearable data, including Garmin data, or anything derived from it.</td></tr>
+      <tr><td>Resend</td><td>Email provider</td><td>Sends service emails; receives your email address and email content, not Garmin health metrics.</td></tr>
+    </tbody>
+  </table></div>
+  <p>We do not sell Garmin data or information derived from it. We disclose it to the service providers above, other than Anthropic and Resend, to operate VAMÁV. We never send it, or anything derived from it, to Anthropic or any other AI, even if you connect Claude. We do not share it for advertising or research or send it to partner studios, spas, or retreats.</p>
+  <p>We do not share consumer health data with affiliates. You can ask for the list of every third party and affiliate that received your data by emailing <a href="mailto:privacy@vamav.app">privacy@vamav.app</a>.</p>
+  <h3 id="section-5">5. Consent</h3>
+  <p>During our private, invite-only preview, we collect consumer health data and biometric signals only with your explicit, opt-in consent provided during onboarding or account setup. Connecting external services—such as Oura (connected directly), Apple Health or wearable devices via Sahha AI (including Garmin), or Claude—requires a separate, distinct action and affirmative authorization from you in the app.</p>
+  <p>AI transparency. VAMÁV never sends Garmin data, or information derived from it, to Anthropic or any other AI, even if you connect Claude. The same applies to data from Oura, Apple Health, and every other wearable. VAMÁV does not use Garmin data or anything derived from it to train, evaluate, or improve AI models, and does not permit third parties receiving that information through VAMÁV to do so.</p>
+  <p>You may withdraw consent at any time. Revoke the Claude connector in My account or email <a href="mailto:privacy@vamav.app">privacy@vamav.app</a>. To disconnect Oura, Apple Health, Garmin, or another wearable and stop future collection, go to My account, then Connectors, and tap Disconnect, or email <a href="mailto:privacy@vamav.app">privacy@vamav.app</a>. Withdrawal stops future collection or sharing, as applicable, but does not undo prior processing. We never sell consumer health data; selling it would require a separate signed authorization, which we do not request.</p>
+  <h3 id="section-6">6. Your rights</h3>
+  <ul>
+    <li>Confirm whether we collect, share, or sell your consumer health data, and access it, including the list of third parties and affiliates that received it and their contact details</li>
+    <li>Correct inaccurate data and request an export, including Garmin data and information derived from it</li>
+    <li>Withdraw consent at any time, including by emailing <a href="mailto:privacy@vamav.app">privacy@vamav.app</a></li>
+    <li>Delete your consumer health data. We delete it from our systems. To also end the connection at Oura or Sahha AI, disconnect each wearable in My account, then Connectors, first. Database backups expire on a rolling schedule within 7 days</li>
+  </ul>
+  <p>Make a request in the app or at <a href="mailto:privacy@vamav.app">privacy@vamav.app</a>. We respond within 45 days, extendable once by 45 days when reasonably necessary, and tell you if we extend. Requests are free up to twice a year. If we decline, you may appeal by emailing <a href="mailto:privacy@vamav.app">privacy@vamav.app</a> with "Appeal" in the subject; we respond within 45 days in writing. If your appeal is denied, you may contact your attorney general: Washington (<a href="http://atg.wa.gov/file-complaint">atg.wa.gov/file-complaint</a>), Nevada (<a href="http://ag.nv.gov/">ag.nv.gov</a>), or Connecticut (<a href="http://portal.ct.gov/ag">portal.ct.gov/ag</a>).</p>
+  <h3 id="section-7">7. Geofencing and location</h3>
+  <p>We do not set up virtual boundaries around healthcare facilities or anywhere else, and we do not collect or store precise location.</p>
+  <h3 id="section-8">8. Security and access</h3>
+  <p>Access to consumer health data is limited to people who need it to run VAMÁV. See section 9 of our <a href="/privacy.html">VAMÁV: Privacy Policy and Terms and Conditions</a>.</p>
+  <h3 id="section-9">9. Contact</h3>
+  <p>Somare LLC, 144 N 7th St #401, Brooklyn, NY 11249. <a href="mailto:privacy@vamav.app">privacy@vamav.app</a>.</p>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="/">Home</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/consumer-health-data.html">Consumer Health Data</a>
+        <a href="/privacy.html#terms">Terms</a>
+      </div>
+    </div>
+    <div class="fine">
+      <span class="mono">VAMÁV is a wellness tool, not a medical device.</span>
+      <span class="mono">© 2026 Somare LLC</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

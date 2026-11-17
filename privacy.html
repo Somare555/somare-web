@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy and Terms · VAMÁV</title>
+<meta name="description" content="How VAMÁV collects, uses, and protects your information, and the terms for using VAMÁV.">
+<link rel="canonical" href="https://vamav.app/privacy.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#05080f; --navy-2:#070c18; --text:#f0ebe3; --muted:rgba(240,235,227,.72); --hairline:rgba(240,235,227,.1);
+    --orange:#e8720c; --orange-warm:#f0900a; --t-accent:#c96b0e;
+    --border:rgba(232,114,12,.22); --border-strong:rgba(232,114,12,.45); --card:rgba(5,8,15,.55);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Cormorant Garamond",serif;background:var(--navy);color:var(--text);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit}
+  .sky{position:fixed;inset:0;z-index:-2;pointer-events:none;
+    background:
+      radial-gradient(70vw 30vh at 50% 104%,rgba(232,114,12,.1),transparent 72%),
+      linear-gradient(to bottom,var(--navy),var(--navy-2))}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  .mono{font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+
+  nav{display:flex;justify-content:space-between;align-items:center;padding:30px 0}
+  nav .brand{display:block;line-height:0}
+  nav .brand img{width:36px;height:36px;display:block}
+  nav .links{display:flex;gap:28px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+  nav .links a{text-decoration:none}
+  nav .links a:hover,nav .links a[aria-current]{color:var(--text)}
+
+  /* policy body: one readable column */
+  .doc{max-width:720px;margin:0 auto;padding:48px 0 110px}
+  .doc h1{font-weight:300;font-size:clamp(2.1rem,4.6vw,3.2rem);line-height:1.1;margin:0 0 40px;text-wrap:balance}
+  .doc h2{font-weight:300;font-size:clamp(1.8rem,3.6vw,2.4rem);line-height:1.15;margin:72px 0 18px;padding-top:28px;border-top:1px solid var(--border);scroll-margin-top:24px}
+  .doc h2:first-of-type{margin-top:0;padding-top:0;border-top:0}
+  .doc h3{font-weight:500;font-size:1.55rem;line-height:1.2;margin:48px 0 14px;scroll-margin-top:24px}
+  .doc h4{font-weight:500;font-size:1.22rem;line-height:1.25;margin:30px 0 10px;scroll-margin-top:24px}
+  .doc p{margin:0 0 14px}
+  .doc p.meta{margin:0 0 6px}
+  .doc p.meta + p:not(.meta){margin-top:24px}
+  .doc ul{margin:0 0 16px;padding-left:22px}
+  .doc li{margin:0 0 8px}
+  .doc li::marker{color:var(--orange)}
+  .doc a{color:var(--t-accent);text-decoration:underline;text-decoration-color:var(--border-strong);text-underline-offset:3px;overflow-wrap:anywhere}
+  .doc a:hover{color:var(--orange-warm)}
+  .doc .note{border-left:2px solid var(--orange);background:rgba(232,114,12,.06);padding:14px 18px;margin:0 0 18px;border-radius:0 3px 3px 0}
+  .doc .label{font-weight:500;margin:22px 0 8px}
+  .table{overflow-x:auto;margin:6px 0 20px}
+  .doc table{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.45}
+  .doc th{font-family:"DM Mono",monospace;font-weight:400;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--border)}
+  .doc td{vertical-align:top;padding:12px 12px 12px 0;border-bottom:1px solid var(--hairline)}
+
+  footer{padding:60px 0 40px;border-top:1px solid var(--hairline)}
+  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:baseline}
+  .foot a{text-decoration:none;color:var(--muted);margin-right:22px}
+  .foot a:hover{color:var(--text)}
+  .fine{margin-top:28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .fine span{font-size:10px;letter-spacing:.24em}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+
+<div class="wrap">
+  <nav>
+    <a class="brand" href="/" aria-label="VAMÁV home"><img src="/brand/monogram-96.png" alt="" width="36" height="36"></a>
+    <div class="links">
+      <a class="mono" href="/privacy.html">Privacy</a>
+      <a class="mono" href="/consumer-health-data.html">Health data</a>
+      <a class="mono" href="/privacy.html#terms">Terms</a>
+    </div>
+  </nav>
+</div>
+
+<main class="wrap">
+<article class="doc">
+  <h1>Privacy Policy and Terms and Conditions</h1>
+  <h2 id="privacy">Part 1. Privacy Policy</h2>
+  <p class="mono meta">Effective date: September 30, 2026</p>
+  <p class="mono meta">Last updated: November 17, 2026</p>
+  <h3 id="section-1">1. Who we are and what this policy covers</h3>
+  <p>Somare LLC ("VAMÁV," “Somare”, "we," "us") runs VAMÁV, a mobile-first web app for nervous-system regulation and somatic wellness at vamav.app. VAMÁV recommends daily practices, in-person studios, places, and retreats. This policy explains what we collect, why, who receives it, and the choices you have. It applies to the VAMÁV app, somare.app, and emails we send from VAMÁV &lt;login@vamav.app&gt;.</p>
+  <p>VAMÁV is currently in a private, invite-only preview. Some features described here are built but switched off, or planned for launch. We say so where that applies, and we will update this policy before any of them go live.</p>
+  <p>VAMÁV is a wellbeing tool. It does not diagnose, treat, or prevent any condition, and it does not replace care from a qualified professional. VAMÁV is not a healthcare provider, and HIPAA does not apply to the information you give us. We protect it under the state laws described below.</p>
+  <p>If you live in Washington, Nevada, or Connecticut, or want the detailed account of how we handle health information, read our <a href="/consumer-health-data.html">VAMÁV: Consumer Health Data Privacy Policy</a>.</p>
+  <h3 id="section-2">2. The short version</h3>
+  <ul>
+    <li>We collect what you tell VAMÁV, data from your Oura ring if you connect it to VAMÁV directly, data from Apple Health, Garmin, or other supported sources if you connect them through our integration provider Sahha AI, and the minimum technical data needed to keep you signed in.</li>
+    <li>Much of it is health information. We use it only to run VAMÁV for you.</li>
+    <li>We do not sell your data. We do not share it for advertising, or cross-context behavioral advertising.</li>
+    <li>Claude receives your data only if you connect it yourself, and you can revoke it any time. Claude never receives wearable data.</li>
+    <li>You can export your journal, delete what Claude saved, and delete your whole account yourself.</li>
+  </ul>
+  <h3 id="section-3">3. Information we collect</h3>
+  <h4>3.1 Account and sign-in</h4>
+  <ul>
+    <li>Email address (required for an account). An account record also has a name field.</li>
+    <li>Password (optional, at least 10 characters). We store only a secure hash, never the password itself. You can sign in with a one-time magic link instead. Magic links and password-reset links expire after 15 minutes and work once.</li>
+    <li>Session data. When you sign in we create a session that records your IP address and browser user agent. Sessions last up to 180 days from their last renewal, or until you log out.</li>
+  </ul>
+  <p>You can use parts of VAMÁV without an account. In that case your data stays in your browser and never reaches our servers.</p>
+  <h4>3.2 What you enter in VAMÁV</h4>
+  <ul>
+    <li>Onboarding: how you are arriving (Calm, Stressed, Tired, Anxious, or Overwhelmed), your goals (sleep, stress, recovery, grounding), your interests (virtual, in-person, travel), your daily time budget, and your intensity preference.</li>
+    <li>Menstrual cycle (optional): the start date of your last period and your cycle length. We use these to compute your cycle phase.</li>
+    <li>Journal check-ins after sessions: mood, feelings (such as Lighter, Tense, Foggy), and free-text notes.</li>
+    <li>Emotional-release entries: when VAMÁV detects a possible release, you confirm or correct it. Answers are release, anxiety that stayed, moving, other, or none. You can record signs (cried, shook, deep sighs, laughed, yawned, felt warm, felt lighter) and sleep signs afterward (such as vivid dreams, night sweats, or restlessness).</li>
+    <li>Bookings you log by hand: place, service, date and time, location, status, and link. Activity tags record who led a ring-logged workout and where.</li>
+    <li>Uploaded documents (for example a physio plan or clinic letter): your browser reads the file on your device. The text is never stored on our servers or sent anywhere. We keep only the filename, the date added, and tags derived from it, such as goals, a caution (for example "knee · post-op"), and activities. Caution tags stop affecting recommendations after twelve weeks unless you confirm them, and stay in your account until you remove them or delete your account.</li>
+    <li>Activity in the app: favorites, named saved lists, completed practices and the length you chose, partner video plays, XP, streaks, badges, and your plan tier.</li>
+  </ul>
+  <h4>3.3 Wearable device data (optional, with your consent)</h4>
+  <p>Oura connects to VAMÁV directly, never through Sahha AI. Apple Health, Garmin, and every other supported source connect through Sahha AI.</p>
+  <p class="label">Oura (direct)</p>
+  <p>If you connect your Oura ring and grant permission, VAMÁV reads from Oura: your age and biological sex (and nothing else from your Oura profile), daily readiness, sleep, activity, stress, and resilience, heart rate, workouts, and sessions such as breathing or meditation. We never ask Oura for your email, and we never keep or show your weight, height, or ring IDs.</p>
+  <p>We store the last 7 days of Oura summaries: each day’s readiness and its contributors, temperature deviation, sleep and activity scores, steps, calories, active time, and stress, and each sleep period’s HRV, heart rate, sleep stages and duration, efficiency, and bed and wake times. Older history is read from Oura when you view it and is not stored on our servers. VAMÁV checks Oura for new data at most once every 10 minutes.</p>
+  <p>Your Oura access keys are encrypted and stored in our database, locked so each member can only reach their own row. We also keep a one-way hash of your Oura account ID so one ring can be linked to only one VAMÁV account. Disconnecting Oura deletes the keys, the stored readings, and the link, and asks Oura to cancel VAMÁV’s access.</p>
+  <p class="label">Apple Health (via Sahha AI, iPhone app only)</p>
+  <p>If you connect Apple Health in the VAMÁV iPhone app and allow it in Apple’s Health permissions, Sahha AI’s software on your phone reads sleep, steps, heart rate, resting heart rate, heart rate variability, active energy, and workouts, and can send new readings in the background. Access is read-only: VAMÁV never writes to Apple Health. You can change what Apple Health shares in your iPhone’s Settings.</p>
+  <p class="label">Garmin and other wearables (via Sahha AI)</p>
+  <p>If you connect a supported wearable device (such as Garmin or other compatible fitness trackers) via Sahha AI and grant permission, VAMÁV reads only these metrics through Sahha AI: readiness, sleep, and activity scores; steps; resting heart rate; heart rate variability; sleep start, end, and duration; heart rate during sleep; active calories; moderate and high activity minutes; heart rate and workout sessions; and the device’s model name. We do not get personal info, menstrual cycle, or resilience through Sahha AI.</p>
+  <p>For data that comes through Sahha AI, we store the last 7 days of summary numbers, plus each day’s heart-rate samples (time and beats per minute) and workouts (start, end, type, calories, and distance), and delete anything older. Older history is read from Sahha AI when you view it and is not stored on our servers.</p>
+  <p class="label">All wearables</p>
+  <p>We also save a snapshot of your readings with your journal, kept until you delete the entry or your account: readiness score, average HRV, daily stress summary, stressed and restored seconds, activity score, steps, active minutes, the day’s workouts, heart rate before, during, and after a session, and that night's HRV compared with your week. We use the age and sex from your Oura profile to estimate an age-adjusted maximum heart rate; we do not store them. If you connect Garmin, VAMÁV uses the Garmin data you authorize for these purposes, including your body read, journal, emotional-release detection, cycle phase, and personalized practice, place, and retreat recommendations, as applicable to the data available.</p>
+  <h4 id="google-calendar">Google Calendar (optional, with your consent)</h4>
+  <p class="note">VAMÁV’s use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  <p class="label">What we read</p>
+  <p>Our access is read-only. We cannot create, edit, or delete anything in your calendar.</p>
+  <ul>
+    <li>Events: title, description, location, video-call links, start and end time, whether an event is cancelled, and whether it is marked busy or free.</li>
+    <li>People on an event: only how many there are and whether you said yes or no. We never read other people’s names or emails.</li>
+    <li>Calendar list: which calendars you have and which are turned on. We do not read calendar names.</li>
+    <li>Account: the email of the Google account you connected, so we can show you which one it is.</li>
+  </ul>
+  <p class="label">How we use it</p>
+  <ul>
+    <li>It powers “breathe before big moments” reminders. We look at the next 36 hours, spot meetings, calls, and important events, and schedule a breathwork notification before them.</li>
+    <li>The title and description are scanned only for keywords like “call,” “interview,” or “pitch,” then discarded right away.</li>
+  </ul>
+  <p class="label">What we store, where, and how long</p>
+  <ul>
+    <li>We never store event data. No titles, descriptions, locations, attendees, or event times are saved on our servers: not in our database, not in logs.</li>
+    <li>We store only: your Google access keys (encrypted), the connected Google email (encrypted), what access you granted, and when it was connected or refreshed. This lives in our database (Supabase), locked so each user can only reach their own row, until you disconnect or delete your account.</li>
+    <li>On your phone: only the reminders we schedule, each with its time and a short line naming the kind of event and when it starts (for example, a call at 2:00), kept for 14 days and cleared on sign-out.</li>
+  </ul>
+  <p class="label">When it syncs</p>
+  <p>No background syncing. It checks only when you open the app or come back to it: at most once every 5 minutes, and never more than 30 times an hour.</p>
+  <p class="label">Disconnecting or deleting your account</p>
+  <p>Disconnecting deletes the stored keys immediately and tells Google to cancel our access, usually within seconds. Deleting your account does the same. Any waiting reminders are cancelled the next time the app opens. Our database backups roll off after 7 days, so the deleted keys are fully gone within a week.</p>
+  <p class="label">Who it goes to</p>
+  <p>Calendar data never goes to Claude, Sahha, analytics, or any other service. It goes from Google to our server (hosted by Vercel) to your phone.</p>
+  <p class="label">Planned</p>
+  <p>Other calendar providers such as Outlook may be added later, and we will update this policy first.</p>
+  <h4>3.4 Inferences VAMÁV makes</h4>
+  <ul>
+    <li>Daily body read: a summary of load and recovery from your ring data.</li>
+    <li>Emotional-release detection: VAMÁV looks for heart-rate patterns that can accompany an emotional release and asks you to confirm or correct it.</li>
+    <li>Cycle phase: calculated from the dates you enter.</li>
+    <li>Recommendations: practices, places, and retreats ranked for you using the above.</li>
+  </ul>
+  <p>These inferences are health information. They personalize suggestions and are never used to make decisions with legal or similarly significant effects on you, such as decisions about credit, housing, employment, insurance, or healthcare.</p>
+  <h4>3.5 Claude connector (optional, set up by you)</h4>
+  <p>You can connect Claude, Anthropic's AI assistant, to VAMÁV. You create a connector token (stored as a hash; one per account; revocable), and Claude then calls VAMÁV using the Model Context Protocol.</p>
+  <ul>
+    <li>Sent to Claude: the state you chose in the app, your goals, your cycle phase (calculated from the dates you entered), your journal trend (practices completed, active days, check-ins, mood direction and average, top feelings, and your current streak, covering up to 90 days), and the wellness-context entries Claude saved.</li>
+    <li>Never sent to Claude: wearable data of any kind, or anything VAMÁV works out from it, such as your body read, readiness, HRV, stress, or detected emotional releases.</li>
+    <li>Saved by Claude into VAMÁV: a "wellness context" entry with a theme (up to 60 characters), a one-sentence summary (up to 280 characters), one to three goals, and an optional state. Each entry expires after one to twelve weeks. VAMÁV's database is built so it cannot store conversation transcripts.</li>
+    <li>You can see and delete every entry in the app, and revoke the connector at any time.</li>
+  </ul>
+  <h4>AI transparency for Garmin data</h4>
+  <p>VAMÁV never sends Garmin data, or information derived from it, to Claude or any other AI, even if you connect Claude. The same applies to data from Oura, Apple Health, and every other wearable.</p>
+  <p>VAMÁV does not use Garmin data or information derived from it to train, evaluate, or improve AI models, and does not permit third parties receiving that information through VAMÁV to do so.</p>
+  <h4>3.6 Location</h4>
+  <p>If you allow it, VAMÁV asks your browser for your location to sort places by distance. We ask only when you use that feature. Your coordinates stay in memory for that session only and are never stored or sent to our servers or anyone else. If you decline, distances are measured from Union Square, New York. When your location is shown on the map, the map tiles your browser downloads cover your approximate area, so the map tile provider (CARTO, using OpenStreetMap data) can infer a general area from those requests. We do not use geofencing.</p>
+  <h4>3.7 Retreat checkout demo</h4>
+  <p>Retreat checkout is a demonstration. It asks for your name, email, and phone number, but nothing is charged and those details are not saved or sent.</p>
+  <h4>3.8 Waitlist</h4>
+  <p>If you join the VAMÁV waitlist, we collect your email address (and any other details the form asks for) to send you launch news. Our email platform Flodesk stores it. Every email includes an unsubscribe link.</p>
+  <h4>3.9 Payments (at launch)</h4>
+  <p>VAMÁV takes no payments today. When paid plans launch, Stripe will process payments. Stripe collects your card details directly; VAMÁV never sees or stores full card numbers. We will receive your plan, billing status, and limited details such as card brand and last four digits.</p>
+  <h3 id="section-4">4. Sensitive information and consent</h3>
+  <p>Several categories above are sensitive personal data under state law, including mental and physical health information, menstrual and reproductive health information, biometric-derived signals such as heart rate and HRV, and inferences drawn from them. We collect and use them only with your opt-in consent, and only to provide the features you use. You can withdraw consent at any time (see section 10). Withdrawal stops future collection; it does not affect anything done before you withdrew.</p>
+  <h3 id="section-5">5. How we use information</h3>
+  <ul>
+    <li>To provide VAMÁV: your account, sync across devices, recommendations, journal, streaks and badges, and the features you turn on.</li>
+    <li>To personalize practices, places, and retreats using your onboarding answers, check-ins, cycle phase, uploaded-document tags, and connected device data.</li>
+    <li>To send sign-in, password-reset, account-deletion, and service emails. Waitlist and marketing emails go only to people who opted in.</li>
+    <li>To keep VAMÁV secure, prevent abuse, and debug. Our systems keep health data and email addresses out of URLs and logs.</li>
+    <li>To schedule breathwork reminders before meetings, calls, and important events using your connected calendar, as described in section 3.</li>
+    <li>To comply with law and enforce our Terms.</li>
+  </ul>
+  <p>We do not use your information for advertising, we do not build advertising profiles.</p>
+  <h3 id="section-6">6. Who receives information</h3>
+  <p>We do not sell personal information, including Garmin data or information derived from it, and we do not share it for cross-context behavioral advertising or research. We do disclose information to service providers for the purposes below and, when you separately authorize the Claude connector, to Anthropic. These disclosures are described below; they are not sales.</p>
+  <h4>6.1 Service providers that process data for us</h4>
+  <p>Each works under a contract that limits use of your data to providing services to VAMÁV.</p>
+  <div class="table"><table>
+    <thead><tr><th>Provider</th><th>What it does</th><th>What it can see</th></tr></thead>
+    <tbody>
+      <tr><td>Vercel</td><td>Hosting and serverless functions</td><td>All data passing through the app, request IP addresses</td></tr>
+      <tr><td>Supabase (Postgres)</td><td>Main database. Row-level security keeps each member's rows separate</td><td>Everything stored with your account</td></tr>
+      <tr><td>Upstash (Redis)</td><td>Older data store being retired. For accounts created before September 2026 it may hold a copy of app state keyed by email, plus sessions and connector tokens</td><td>Same as Supabase for those accounts</td></tr>
+      <tr><td>Resend</td><td>Sends sign-in, password-reset, and deletion emails</td><td>Your email address and email content</td></tr>
+      <tr><td>Sahha AI</td><td>Integration provider for wearable device data other than Oura</td><td>Wearable metrics and health data you authorize to connect</td></tr>
+      <tr><td>Flodesk</td><td>Waitlist emails</td><td>Waitlist email address</td></tr>
+      <tr><td>Stripe (at launch)</td><td>Payments</td><td>Payment and billing details</td></tr>
+    </tbody>
+  </table></div>
+  <p>For Garmin data specifically, Sahha AI receives the wearable information you authorize and provides the integration; Vercel processes information passing through the app for hosting; Supabase stores account data and stored wearable-derived readings; and Upstash may hold app state for older accounts as described above. Anthropic never receives Garmin data or information derived from it; if you connect Claude, it receives only what section 3.5 describes. Resend handles service emails, not Garmin health metrics. We do not send Garmin health data to partner studios, spas, or retreats.</p>
+  <p>Google Calendar data is not sent to Claude, Sahha AI, analytics, partner studios, or anyone else. It passes through our own server, hosted by Vercel, without being stored.</p>
+  <p>We plan to move our database from Supabase to Amazon Web Services Postgres within the next year. We will update this policy when we do.</p>
+  <h4>6.2 Services you connect</h4>
+  <ul>
+    <li>Oura (direct): VAMÁV connects to Oura directly with your permission, not through Sahha AI, as described in section 3.3. Oura’s privacy policy governs data held by Oura.</li>
+    <li>Apple Health and other wearables (via Sahha AI): VAMÁV connects to Apple Health and other supported wearable devices (such as Garmin and other compatible platforms) using Sahha AI with your permission. The privacy policies of Sahha AI and your wearable provider govern data held by those services.</li>
+    <li>Anthropic (Claude): only if you connect it, as described in section 3.5.</li>
+  </ul>
+  <h4>6.3 Resources your browser loads</h4>
+  <p>To display the app, your browser loads fonts from Google Fonts, the Leaflet map library from unpkg, and map tiles from CARTO using OpenStreetMap data. These providers receive your IP address and standard browser information when your browser requests these files. They do not receive your VAMÁV account or health data.</p>
+  <p>When you type a neighborhood, or a place’s address, to show it on the map, your browser looks it up with OpenStreetMap’s Nominatim service. Nominatim receives only that text, your IP address, and standard browser information, never the class, the service, or anything from your journal.</p>
+  <h4>6.4 Partners and external links</h4>
+  <ul>
+    <li>Partner studios, spas, and retreats are independent businesses. Links to their websites are plain outbound links. Once you leave VAMÁV, their privacy policies apply.</li>
+    <li>Partner video embeds are built but switched off. When they are enabled, videos will play in sandboxed frames, and the video provider will receive your IP address and browser information. We will update this policy first.</li>
+    <li>We do not send your health data to partner studios, spas, or retreats.</li>
+  </ul>
+  <h4>6.5 Legal and safety reasons</h4>
+  <p>We disclose information when required by valid legal process, and to protect the rights, safety, and property of our members or others. For health information, including reproductive health information, see section 14.</p>
+  <h4>6.6 Business transfers</h4>
+  <p>If VAMÁV is involved in a merger, acquisition, or sale of assets, information may transfer to the successor, which must honor this policy. Where state law requires consent to transfer health information, we will ask for it first, and you can delete your account before any transfer.</p>
+  <h3 id="section-7">7. Cookies and browser storage</h3>
+  <ul>
+    <li>Session cookie: set by our authentication system (Better Auth) to keep you signed in. It is strictly necessary.</li>
+    <li>Browser local storage: VAMÁV keeps a full copy of your app data in your browser's local storage so the app works quickly and offline, along with an older sign-in token that we are phasing out. Anyone with access to your device and browser profile could see it. Clearing your browser data removes it. Deleting your account clears it on the device where you confirm deletion.</li>
+    <li>No analytics, advertising, or tracking cookies, pixels, or session replay.</li>
+  </ul>
+  <p>Do Not Track and Global Privacy Control. Because we do not sell data, share it for advertising, or track you across sites, there is nothing for these signals to switch off. We still treat a Global Privacy Control signal as a valid opt-out of sale, sharing, and targeted advertising for your browser and account.</p>
+  <h3 id="section-8">8. How long we keep information</h3>
+  <div class="table"><table>
+    <thead><tr><th>Information</th><th>How long</th></tr></thead>
+    <tbody>
+      <tr><td>Account, profile, journal (including the readings saved with each entry), bookings, practices, saved items, and uploaded-document tags</td><td>Until you delete the item or your account</td></tr>
+      <tr><td>Wearable summaries from Oura and Sahha AI, including Sahha AI’s daily heart-rate samples and workouts</td><td>7 days, then deleted; deleted sooner when you disconnect that source or delete your account</td></tr>
+      <tr><td>Oura account ID (one-way hash)</td><td>Until you disconnect Oura or delete your account</td></tr>
+      <tr><td>Session records (IP address, user agent)</td><td>Until the session ends or expires (180 days after its last renewal)</td></tr>
+      <tr><td>Magic links and password-reset links</td><td>15 minutes, single use</td></tr>
+      <tr><td>Account-deletion confirmation link</td><td>1 hour</td></tr>
+      <tr><td>Claude wellness-context entries</td><td>1 to 12 weeks, as set when saved, or until you delete them</td></tr>
+      <tr><td>Claude connector token (hashed)</td><td>Until you revoke it or delete your account</td></tr>
+      <tr><td>Google Calendar access keys (encrypted)</td><td>Until you disconnect Google Calendar or delete your account</td></tr>
+      <tr><td>Google Calendar event data</td><td>Never stored</td></tr>
+      <tr><td>Breathwork reminders on your phone</td><td>14 days, cleared on sign-out</td></tr>
+      <tr><td>Location coordinates</td><td>Current session only, never stored</td></tr>
+      <tr><td>Uploaded document text</td><td>Never stored</td></tr>
+      <tr><td>Retreat demo details</td><td>Never stored</td></tr>
+      <tr><td>Waitlist email</td><td>Until you unsubscribe or ask us to delete it</td></tr>
+      <tr><td>Database backups</td><td>Deleted on a rolling schedule, within 7 days</td></tr>
+      <tr><td>Browser local storage</td><td>Until you clear it, log out and clear it, or delete your account on that device</td></tr>
+    </tbody>
+  </table></div>
+  <h3 id="section-9">9. How we protect information</h3>
+  <ul>
+    <li>Row-level security isolates each member's data in our database.</li>
+    <li>Passwords and connector tokens are stored only as hashes.</li>
+    <li>Data travels over encrypted connections (HTTPS).</li>
+    <li>Health data and email addresses are kept out of URLs and logs, and signed-in pages are not cached.</li>
+    <li>Health data is designed to be stored separately from identity data.</li>
+  </ul>
+  <p>No system is perfectly secure. If a breach affects your personal information, we will notify you and regulators as the law requires.</p>
+  <h3 id="section-10">10. Your rights and choices</h3>
+  <p>Wherever you live in the United States, you can ask us to:</p>
+  <ul>
+    <li>Know and access: confirm whether we process your data and get a copy of it, including the categories of sources, purposes, and the third parties we disclosed it to.</li>
+    <li>Port: get your data in a portable, machine-readable format. You can export your journal as a CSV yourself; for everything else, email us.</li>
+    <li>Correct inaccurate information. You can edit most of it in the app.</li>
+    <li>Delete your information. You can delete your whole account yourself in My account, then Delete account; we email a confirmation link to your address, and confirming deletes your account and everything stored with it. You can also delete Claude's wellness-context entries individually, and ask us by email.</li>
+    <li>Withdraw consent for health data, Oura, Apple Health, Garmin and other Sahha AI-compatible connectors, and Claude at any time. To disconnect Oura, Apple Health, Garmin, or another wearable and stop future collection, go to My account, then Connectors, and tap Disconnect, or email <a href="mailto:privacy@vamav.app">privacy@vamav.app</a>. Disconnecting deletes the link and the stored readings from that source and tells Oura or Sahha AI to end the connection. Revoke the Claude connector in My account, or email <a href="mailto:privacy@vamav.app">privacy@vamav.app</a>. You may also request access, correction, deletion, or an export of Garmin data and information derived from it at that address.</li>
+    <li>Opt out of sale, targeted advertising, and profiling for significant decisions. We do none of these, and a request still gets recorded.</li>
+    <li>Get a list of the specific third parties that received your personal or health data.</li>
+  </ul>
+  <h4>What deletion covers</h4>
+  <p>Account deletion removes your sign-in and email address, journal, practices, bookings, saved items, profile, cycle dates, document tags, stored ring readings, what Claude saved, and Claude's access, from our main database and the older Upstash store, and clears VAMÁV data from the device where you confirm. To also end the connection at Oura or Sahha AI, disconnect each wearable in My account, then Connectors, before you delete your account. Some copies sit outside our control: your health data history stays with Oura, Apple Health, Garmin, and/or Sahha AI, along with your conversations staying in Claude, other devices keep what their browser stored until you clear it, and emails we already sent stay in your inbox. Backup copies expire within 7 days. We may keep a record that you made a request, to prove we honored it.</p>
+  <h4>How to make a request</h4>
+  <ul>
+    <li>In the app (export, deletion, Claude connector), or</li>
+    <li>Email privacy@vamav.app from the address on your account.</li>
+  </ul>
+  <p>We verify requests by confirming control of your account email. You may use an authorized agent; we will ask for your signed permission and may ask you to confirm your identity directly. We respond within 45 days, and may extend once by 45 more days if we tell you why. Requests are free, up to twice a year for access copies.</p>
+  <h4>Appeals</h4>
+  <p>If we decline your request, you can appeal by replying to our decision or emailing privacy@vamav.app with "Appeal" in the subject. We will answer within 45 days (60 days where state law allows). If you disagree with the result, you can contact your state attorney general.</p>
+  <h4>No discrimination</h4>
+  <p>We will never deny service, charge a different price, or give lower quality because you exercised a privacy right.</p>
+  <h3 id="section-11">11. State-specific information</h3>
+  <h4>California</h4>
+  <p>In the last 12 months we collected these categories under the California Consumer Privacy Act: identifiers (email, name, IP address, account ID); customer records (email; at launch, billing records); characteristics of protected classifications (age and sex from Oura); internet activity (in-app activity, session data); inferences (body read, emotional-release detection, recommendations); and sensitive personal information (health information including journal notes, menstrual data, account login credentials). We do not collect or store geolocation. Sources: you, your device, Oura, and Sahha AI compatible connectors when you connect them. Purposes: section 5. We disclosed these to the service providers and connected services in section 6 for business purposes. We have not sold or shared personal information, and have no actual knowledge of selling or sharing data of anyone under 16. We use sensitive personal information only for purposes permitted under the CCPA regulations, so the right to limit does not apply. We do not disclose personal information to third parties for their direct marketing (California Civil Code section 1798.83).</p>
+  <h4>Washington, Nevada, and Connecticut</h4>
+  <p>See our <a href="/consumer-health-data.html">VAMÁV: Consumer Health Data Privacy Policy</a>.</p>
+  <h4>Nevada</h4>
+  <p>We do not sell covered information as defined in Nevada law. You may still submit an opt-out request to privacy@vamav.app.</p>
+  <h4>Other states</h4>
+  <p>Residents of Colorado, Connecticut, Delaware, Florida, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah, Virginia, and states whose laws take effect later have the rights in section 10, including appeal. Minnesota residents may also ask for the list of specific third parties and question the result of any profiling.</p>
+  <h3 id="section-12">12. Where data is stored</h3>
+  <p>VAMÁV is intended for people in the United States. Our providers store data in the United States us-east-1.</p>
+  <h3 id="section-13">13. Children and teens</h3>
+  <p>VAMÁV is only for people 18 and older. We do not knowingly collect personal information from anyone under 18. If you believe a minor has given us information, email privacy@vamav.app and we will delete it.</p>
+  <h3 id="section-14">14. Reproductive health and law enforcement requests</h3>
+  <p>Menstrual cycle information is reproductive health information. We never sell it and never use it for advertising. We disclose health information to government or law enforcement only when compelled by a valid court order, warrant, or subpoena. Where lawful, we will tell you before disclosing and challenge requests that are overbroad or that seek information about lawful reproductive or gender-affirming care.</p>
+  <h3 id="section-15">15. Changes to this policy</h3>
+  <p>We will post changes here and update the date at the top. For material changes, we will notify you in the app or by email before they take effect. We will not use your health information for a new purpose without first asking for your consent.</p>
+  <h3 id="section-16">16. Contact</h3>
+  <p>Somare LLC, 144 N 7th st #401 Brooklyn, NY 11249. Email: privacy@vamav.app.</p>
+  <h2 id="terms">Part 2. Terms and Conditions</h2>
+  <p class="mono meta">Effective date: September 30, 2026</p>
+  <p>These Terms are a contract between you and Somare LLC, a New York limited liability company ("VAMÁV," "we," "us"). By creating an account or using VAMÁV, you agree to them. Please read sections 4 (wellbeing, not medical care), 17 (limits on liability), and 20 (disputes) carefully.</p>
+  <h3 id="terms-1">1. The service</h3>
+  <p>VAMÁV is a mobile-first web app for nervous-system regulation and somatic wellness. It recommends daily practices, in-person studios and places, and retreats, and lets you keep a journal and connect a wearable. Our Privacy Policy in Part 1 and our <a href="/consumer-health-data.html">VAMÁV: Consumer Health Data Privacy Policy</a> explain how we handle your information and are part of these Terms.</p>
+  <h3 id="terms-2">2. Eligibility</h3>
+  <p>You must be at least 18 years old and able to form a binding contract. VAMÁV is offered to people in the United States. Its place catalog currently covers New York City.</p>
+  <h3 id="terms-3">3. Private preview</h3>
+  <p>VAMÁV is in a private, invite-only preview. During the preview:</p>
+  <ul>
+    <li>Access requires an invitation. Please do not share the preview link beyond the people it was given to.</li>
+    <li>Features, content, prices, and plans shown are demonstrations and may change or disappear without notice. Demo mode uses clearly labeled synthetic data.</li>
+    <li>No payments are taken. Retreat checkout is a demonstration and nothing is booked or charged.</li>
+    <li>The preview is provided as-is. We may pause or end it at any time.</li>
+  </ul>
+  <h3 id="terms-4">4. Wellbeing tool, not medical care</h3>
+  <ul>
+    <li>VAMÁV supports wellbeing practices. It is not a medical device and has not been evaluated by the FDA. It does not diagnose, treat, cure, or prevent any disease or condition, and does not replace advice, diagnosis, or treatment from a doctor, therapist, or other qualified professional.</li>
+    <li>Body reads, emotional-release detection, cycle phases, heart-rate zones, and recommendations are estimates based on consumer wearable data and what you enter. They can be wrong.</li>
+    <li>Breathwork, movement, cold or heat exposure, and other practices can affect your body. Talk to a healthcare professional before starting if you are pregnant, have a heart, respiratory, or seizure condition, a history of fainting, mental health concerns, a recent injury or surgery, or any other health concern. Stop any practice that causes pain, dizziness, or distress.</li>
+    <li>VAMÁV does not give medical advice based on documents you upload. Tags from them only adjust suggestions.</li>
+    <li>If you are in crisis or thinking about harming yourself, call or text 988 (Suicide and Crisis Lifeline). In an emergency, call 911. VAMÁV is not monitored for emergencies.</li>
+  </ul>
+  <h3 id="terms-5">5. Your account</h3>
+  <p>You are responsible for keeping your email account and password secure and for activity under your account. Tell us promptly at support@vamav.app if you think someone else has accessed it. VAMÁV stores a copy of your data in your browser, so avoid using VAMÁV on shared devices or clear your browser data afterward. You may delete your account at any time in My account.</p>
+  <p>You can connect third-party services, including Oura, wearable data platforms via Sahha AI (such as Garmin and other supported devices), and Claude (Anthropic). They are provided by those companies under their own terms and privacy policies, and your use of them is between you and them. VAMÁV is not responsible for their availability, accuracy, or conduct. Anything Claude produces, including wellness-context entries it saves into VAMÁV, is generated by AI, may be inaccurate, and is not medical advice. You can revoke a connection at any time.</p>
+  <p>You can connect third-party services such as Oura, Garmin and Claude (Anthropic). They are provided by those companies under their own terms and privacy policies, and your use of them is between you and them. VAMÁV is not responsible for their availability, accuracy, or conduct. Anything Claude produces, including wellness-context entries it saves into VAMÁV, is generated by AI, may be inaccurate, and is not medical advice. You can revoke a connection at any time.</p>
+  <h3 id="terms-7">7. Partners, places, and retreats</h3>
+  <p>Studios, spas, instructors, retreats, and content partners shown in VAMÁV are independent third parties. VAMÁV does not provide their services, employ their staff, or control their premises, safety, pricing, availability, or cancellation policies. Your booking or purchase with a partner is a contract between you and that partner, and their terms apply. VAMÁV lists them for your convenience and does not endorse or guarantee them. Bookings you log in VAMÁV are records for you and are not reservations. To the extent permitted by law, VAMÁV is not liable for injuries, losses, or disputes arising from partner services.</p>
+  <h3 id="terms-8">8. Plans and pricing (at launch)</h3>
+  <p>This section and sections 9 to 11 apply once paid plans launch. We will show you the actual price and terms before you pay. Planned tiers, subject to change:</p>
+  <div class="table"><table>
+    <thead><tr><th>Plan</th><th>Planned price</th></tr></thead>
+    <tbody>
+      <tr><td>Sentir</td><td>$11.11 per month or $111.11 per year</td></tr>
+      <tr><td>Soltar</td><td>$22.22 per month or $222.22</td></tr>
+      <tr><td>Sanar</td><td>$111.11 per month</td></tr>
+      <tr><td>Ser</td><td>$555.55 per month, by invitation</td></tr>
+    </tbody>
+  </table></div>
+  <p>Launch promotions (for example a reduced first month) will state the promotional price, how long it lasts, and the price that follows. Prices exclude applicable taxes.</p>
+  <h3 id="terms-9">9. Subscriptions and automatic renewal</h3>
+  <ul>
+    <li>Paid plans renew automatically at the end of each billing period (monthly or yearly) at the then-current price, and we charge your payment method through Stripe, until you cancel.</li>
+    <li>Before you subscribe, we will show the renewal terms, price, billing frequency, and how to cancel, and ask for your affirmative consent. We will send an acknowledgment by email.</li>
+    <li>Cancel any time in the app in My account, then Subscription, or by emailing support@vamav.app. Cancellation takes effect at the end of the current billing period, and you keep access until then.</li>
+    <li>For yearly plans we will remind you 15 to 45 days before renewal.</li>
+    <li>We will give you at least 7 days' notice before any price change applies to you, with instructions on how to cancel.</li>
+    <li>If we offer a free trial that converts to a paid plan, we will tell you the conversion date and price before collecting payment details, and you can cancel before it converts without charge.</li>
+  </ul>
+  <h3 id="terms-10">10. Refunds</h3>
+  <p>Payments are non-refundable except as required by law or stated here. If you cancel within [14] days of your first paid charge, email support@vamav.app for a full refund of that charge. If VAMÁV is unavailable for an extended period because of our fault, we will provide a prorated credit or refund.</p>
+  <h3 id="terms-11">11. Credits, streak make-ups, and rewards</h3>
+  <ul>
+    <li>Partner credits (planned): higher tiers may include credits redeemable for partner classes and retreats, with partners setting their own prices. Credit terms, including expiry, will be shown before you buy. Credits have no cash value, cannot be transferred or sold, and are not gift cards.</li>
+    <li>Streak make-ups (planned): paid make-ups restore a missed streak day, up to three a month.</li>
+    <li>XP, streaks, and badges are for motivation only. They have no cash value, are not property, and cannot be exchanged, sold, or transferred. We may adjust them to fix errors or abuse.</li>
+  </ul>
+  <h3 id="terms-12">12. Your content</h3>
+  <p>You own what you enter into VAMÁV, including journal notes. You give VAMÁV a limited license to store, process, and display it only to provide the service to you. This license ends when you delete the content or your account, except for backup copies that expire on schedule. We never use your content for advertising or research.</p>
+  <h3 id="terms-13">13. Feedback</h3>
+  <p>If you send us ideas or feedback, we may use them without obligation to you.</p>
+  <h3 id="terms-14">14. Acceptable use</h3>
+  <p>You agree not to:</p>
+  <ul>
+    <li>share your account, or access VAMÁV without authorization</li>
+    <li>copy, scrape, reverse engineer, or resell VAMÁV or its content, except as the law allows</li>
+    <li>interfere with VAMÁV's security or operation, or upload malicious code</li>
+    <li>use VAMÁV to break the law or violate others' rights</li>
+    <li>upload documents or information about another person without their permission</li>
+  </ul>
+  <h3 id="terms-15">15. VAMÁV's property</h3>
+  <p>VAMÁV's app, design, practices, text, graphics, name, and logos belong to VAMÁV or its licensors and are protected by law. We grant you a personal, non-exclusive, non-transferable, revocable license to use VAMÁV for your own non-commercial wellbeing under these Terms.</p>
+  <p>Copyright complaints. If you believe content on VAMÁV infringes your copyright, send a notice under 17 U.S.C. § 512 to our designated agent: Somare LLC, 144 N 7th St #401 Brooklyn, NY 11249, and email privacy@vamav.app.</p>
+  <h3 id="terms-16">16. Disclaimers</h3>
+  <p>To the fullest extent permitted by law, VAMÁV is provided "as is" and "as available," without warranties of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, accuracy, and non-infringement. We do not promise that VAMÁV will be uninterrupted, error-free, or that any practice will produce a particular result.</p>
+  <h3 id="terms-17">17. Limits on liability</h3>
+  <p>To the fullest extent permitted by law, VAMÁV and its members, managers, and contractors will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for lost data or profits, arising from your use of VAMÁV. Our total liability for any claim is limited to the greater of the amount you paid VAMÁV in the 12 months before the claim or $100.</p>
+  <p>These limits do not apply to liability for death or personal injury caused by our negligence, fraud, gross negligence, or willful misconduct, or to any liability that cannot be limited under applicable law. New Jersey residents: these limits apply only to the extent permitted by New Jersey law, and nothing in these Terms limits your rights under the New Jersey Truth-in-Consumer Contract, Warranty and Notice Act.</p>
+  <h3 id="terms-18">18. Indemnity</h3>
+  <p>If you break these Terms or the law and a third party brings a claim against VAMÁV as a result, you agree to cover VAMÁV's reasonable losses and costs from that claim, to the extent permitted by law.</p>
+  <h3 id="terms-19">19. Ending your access</h3>
+  <p>You can stop using VAMÁV and delete your account at any time. We may suspend or end your access if you break these Terms, if required by law, or if we discontinue VAMÁV. If we end a paid plan without cause, we will refund the unused portion. Sections that by their nature should survive (such as 12 to 21) survive.</p>
+  <h3 id="terms-20">20. Disputes and governing law</h3>
+  <p>Before filing a claim, please email support@vamav.app so we can try to resolve it informally within 30 days. These Terms are governed by the laws of the State of New York, without regard to conflict-of-laws rules. Either party may bring a claim in small claims court if it qualifies. Otherwise, claims must be brought in the state or federal courts located in [New York County], New York, and both parties consent to their jurisdiction. Nothing here takes away rights you have under the consumer protection laws of the state where you live, including any right to bring a claim there.</p>
+  <h3 id="terms-21">21. General</h3>
+  <ul>
+    <li>Changes. We may update these Terms. For material changes we will notify you in the app or by email at least 30 days before they take effect. If you keep using VAMÁV after that, the new Terms apply. Price changes follow section 9.</li>
+    <li>Entire agreement. These Terms and the policies they reference are the whole agreement between you and VAMÁV about the service.</li>
+    <li>Severability. If a court finds part of these Terms unenforceable, the rest stays in effect.</li>
+    <li>No waiver. Not enforcing a term right away does not waive it.</li>
+    <li>Assignment. You may not transfer these Terms. We may transfer them in a merger, acquisition, or sale of assets.</li>
+    <li>Notices. We send notices to your account email. Send notices to support@vamav.app or 144 N 7th St #401 Brooklyn, NY 11249</li>
+    <li>Electronic communications. You agree to receive agreements, notices, and disclosures electronically.</li>
+  </ul>
+  <h3 id="terms-22">22. Contact</h3>
+  <p>Somare LLC, 144 N 7th St #401 Brooklyn, NY 11249. support@vamav.app.</p>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="/">Home</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/consumer-health-data.html">Consumer Health Data</a>
+        <a href="/privacy.html#terms">Terms</a>
+      </div>
+    </div>
+    <div class="fine">
+      <span class="mono">VAMÁV is a wellness tool, not a medical device.</span>
+      <span class="mono">© 2026 Somare LLC</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
