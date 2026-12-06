@@ -175,6 +175,9 @@
   .waitlist-row:focus-within{border-color:var(--border-strong)}
   .waitlist-ref{display:block;width:100%;max-width:420px;margin:10px auto 0;background:transparent;border:0;border-bottom:1px solid var(--border);outline:0;color:var(--text);font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:300;font-size:15px;letter-spacing:.03em;text-align:center;padding:8px 20px}
   .waitlist-ref::placeholder{color:var(--muted)}
+  .waitlist-input{text-align:center}
+  .waitlist-btn-block{display:block;width:100%;max-width:420px;margin:18px auto 0;border:1px solid var(--t-accent);border-radius:3px;padding:8px 26px}
+  .waitlist-btn-block:hover{border-color:var(--orange-warm)}
   .waitlist-ref:focus{border-bottom-color:var(--border-strong)}
   .form-error{margin-top:12px;font-style:italic;font-weight:300;font-size:1.05rem;color:var(--danger)}
   .waitlist-btn:disabled{opacity:.5;cursor:default}
@@ -221,9 +224,9 @@
     <form class="waitlist-form" onsubmit="handleSubmit(event)">
       <div class="waitlist-row">
         <input class="waitlist-input" id="emailInput" type="email" placeholder="your@email.com" required autocomplete="email">
-        <button class="waitlist-btn" type="submit" aria-label="Join the waitlist">Join</button>
       </div>
       <input class="waitlist-ref" id="refInput" type="text" placeholder="Referred by (optional)" maxlength="100" autocomplete="off" aria-label="Referred by (optional)">
+      <button class="waitlist-btn waitlist-btn-block" type="submit" aria-label="Join the waitlist">Join</button>
     </form>
     <p id="formError" class="form-error" role="alert" hidden>That didn't go through. Check the address and try again.</p>
   </div>
