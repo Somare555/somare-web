@@ -3,7 +3,7 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const { email, first_name } = req.body || {};
+  const { email, first_name, referred_by } = req.body || {};
   if (!email) {
     return res.status(400).json({ error: 'Email required' });
   }
@@ -26,14 +26,28 @@ export default async function handler(req, res) {
   if (optinIp) payload.optin_ip = optinIp;
   if (segmentId) payload.segment_ids = [segmentId];
 
+  const headers = {
+    Authorization: 'Basic ' + Buffer.from(apiKey + ':').toString('base64'),
+    'Content-Type': 'application/json',
+    'User-Agent': 'Somare (www.somare.app)'
+  };
+
+  // "Referred by" goes into the Flodesk custom field labeled "Referred by".
+  // If anything goes wrong here, the signup still goes through without it.
+  const referredBy = typeof referred_by === 'string' ? referred_by.trim().slice(0, 100) : '';
+  if (referredBy) {
+    try {
+      const key = await referredByKey(headers);
+      if (key) payload.custom_fields = { [key]: referredBy };
+    } catch (err) {
+      console.error('Referred by field lookup failed', err);
+    }
+  }
+
   try {
     const response = await fetch('https://api.flodesk.com/v1/subscribers', {
       method: 'POST',
-      headers: {
-        Authorization: 'Basic ' + Buffer.from(apiKey + ':').toString('base64'),
-        'Content-Type': 'application/json',
-        'User-Agent': 'Somare (www.somare.app)'
-      },
+      headers,
       body: JSON.stringify(payload)
     });
 
@@ -49,4 +63,24 @@ export default async function handler(req, res) {
     console.error('Flodesk request failed', err);
     return res.status(502).json({ error: 'Subscribe failed' });
   }
+}
+
+// Finds the key of the Flodesk custom field labeled "Referred by",
+// creating that field if it doesn't exist yet.
+async function referredByKey(headers) {
+  const list = await fetch('https://api.flodesk.com/v1/custom-fields/all', { headers });
+  if (list.ok) {
+    const body = await list.json().catch(() => null);
+    const fields = Array.isArray(body) ? body : (body && body.data) || [];
+    const match = fields.find(f => (f.label || '').trim().toLowerCase() === 'referred by');
+    if (match && match.key) return match.key;
+  }
+  const created = await fetch('https://api.flodesk.com/v1/custom-fields', {
+    method: 'POST',
+    headers,
+    body: JSON.stringify({ label: 'Referred by' })
+  });
+  if (!created.ok) return null;
+  const field = await created.json().catch(() => null);
+  return field && field.key ? field.key : null;
 }
