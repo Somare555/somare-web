@@ -10,73 +10,21 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --navy:#05080f; --navy-2:#070c18; --text:#f0ebe3; --muted:rgba(240,235,227,.72); --hairline:rgba(240,235,227,.1);
-    --orange:#e8720c; --orange-warm:#f0900a; --t-accent:#c96b0e;
-    --border:rgba(232,114,12,.22); --border-strong:rgba(232,114,12,.45); --card:rgba(5,8,15,.55);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:"Cormorant Garamond",serif;background:var(--navy);color:var(--text);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  a{color:inherit}
-  .sky{position:fixed;inset:0;z-index:-2;pointer-events:none;
-    background:
-      radial-gradient(70vw 30vh at 50% 104%,rgba(232,114,12,.1),transparent 72%),
-      linear-gradient(to bottom,var(--navy),var(--navy-2))}
-  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-  .mono{font-family:"DM Mono",monospace;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
-
-  nav{display:flex;justify-content:space-between;align-items:center;padding:30px 0}
-  nav .brand{display:block;line-height:0}
-  nav .brand img{width:36px;height:36px;display:block}
-  nav .links{display:flex;gap:28px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
-  nav .links a{text-decoration:none}
-  nav .links a:hover,nav .links a[aria-current]{color:var(--text)}
-
-  /* policy body: one readable column */
-  .doc{max-width:720px;margin:0 auto;padding:48px 0 110px}
-  .doc h1{font-weight:300;font-size:clamp(2.1rem,4.6vw,3.2rem);line-height:1.1;margin:0 0 40px;text-wrap:balance}
-  .doc h2{font-weight:300;font-size:clamp(1.8rem,3.6vw,2.4rem);line-height:1.15;margin:72px 0 18px;padding-top:28px;border-top:1px solid var(--border);scroll-margin-top:24px}
-  .doc h2:first-of-type{margin-top:0;padding-top:0;border-top:0}
-  .doc h3{font-weight:500;font-size:1.55rem;line-height:1.2;margin:48px 0 14px;scroll-margin-top:24px}
-  .doc h4{font-weight:500;font-size:1.22rem;line-height:1.25;margin:30px 0 10px;scroll-margin-top:24px}
-  .doc p{margin:0 0 14px}
-  .doc p.meta{margin:0 0 6px}
-  .doc p.meta + p:not(.meta){margin-top:24px}
-  .doc ul{margin:0 0 16px;padding-left:22px}
-  .doc li{margin:0 0 8px}
-  .doc li::marker{color:var(--orange)}
-  .doc a{color:var(--t-accent);text-decoration:underline;text-decoration-color:var(--border-strong);text-underline-offset:3px;overflow-wrap:anywhere}
-  .doc a:hover{color:var(--orange-warm)}
-  .doc .note{border-left:2px solid var(--orange);background:rgba(232,114,12,.06);padding:14px 18px;margin:0 0 18px;border-radius:0 3px 3px 0}
-  .doc .label{font-weight:500;margin:22px 0 8px}
-  .table{overflow-x:auto;margin:6px 0 20px}
-  .doc table{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.45}
-  .doc th{font-family:"DM Mono",monospace;font-weight:400;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--border)}
-  .doc td{vertical-align:top;padding:12px 12px 12px 0;border-bottom:1px solid var(--hairline)}
-
-  footer{padding:60px 0 40px;border-top:1px solid var(--hairline)}
-  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:baseline}
-  .foot a{text-decoration:none;color:var(--muted);margin-right:22px}
-  .foot a:hover{color:var(--text)}
-  .fine{margin-top:28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  .fine span{font-size:10px;letter-spacing:.24em}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Beau+Rivage&family=Cormorant+Garamond:wght@300;400&family=Marcellus&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0b0e1a">
+<script src="/js/appearance.js"></script>
+<link rel="stylesheet" href="/css/theme.css">
+<link rel="stylesheet" href="/css/legal.css">
 </head>
 <body>
-<div class="sky" aria-hidden="true"></div>
 
 <div class="wrap">
   <nav>
-    <a class="brand" href="/" aria-label="VAMÁV home"><img src="/brand/monogram-96.png" alt="" width="36" height="36"></a>
+    <a class="vmark small" href="/" aria-label="VAMÁV home"><span class="vmark-v" aria-hidden="true">V</span><span class="vmark-rest" aria-hidden="true">AM<span class="vmark-moon">A</span>V</span></a>
     <div class="links">
-      <a class="mono" href="/privacy.html">Privacy</a>
-      <a class="mono" href="/consumer-health-data.html">Health data</a>
-      <a class="mono" href="/privacy.html#terms">Terms</a>
+      <a class="sc" href="/privacy.html">Privacy</a>
+      <a class="sc" href="/consumer-health-data.html">Health data</a>
+      <a class="sc" href="/privacy.html#terms">Terms</a>
     </div>
   </nav>
 </div>
@@ -85,8 +33,8 @@
 <article class="doc">
   <h1>Privacy Policy and Terms and Conditions</h1>
   <h2 id="privacy">Part 1. Privacy Policy</h2>
-  <p class="mono meta">Effective date: September 30, 2026</p>
-  <p class="mono meta">Last updated: November 17, 2026</p>
+  <p class="meta">Effective date: September 30, 2026</p>
+  <p class="meta">Last updated: November 17, 2026</p>
   <h3 id="section-1">1. Who we are and what this policy covers</h3>
   <p>Somare LLC ("VAMÁV," “Somare”, "we," "us") runs VAMÁV, a mobile-first web app for nervous-system regulation and somatic wellness at vamav.app. VAMÁV recommends daily practices, in-person studios, places, and retreats. This policy explains what we collect, why, who receives it, and the choices you have. It applies to the VAMÁV app, somare.app, and emails we send from VAMÁV &lt;login@vamav.app&gt;.</p>
   <p>VAMÁV is currently in a private, invite-only preview. Some features described here are built but switched off, or planned for launch. We say so where that applies, and we will update this policy before any of them go live.</p>
@@ -319,7 +267,7 @@
   <h3 id="section-16">16. Contact</h3>
   <p>Somare LLC, 144 N 7th st #401 Brooklyn, NY 11249. Email: privacy@vamav.app.</p>
   <h2 id="terms">Part 2. Terms and Conditions</h2>
-  <p class="mono meta">Effective date: September 30, 2026</p>
+  <p class="meta">Effective date: September 30, 2026</p>
   <p>These Terms are a contract between you and Somare LLC, a New York limited liability company ("VAMÁV," "we," "us"). By creating an account or using VAMÁV, you agree to them. Please read sections 4 (wellbeing, not medical care), 16 (limits on liability), and 19 (disputes) carefully.</p>
   <h3 id="terms-1">1. The service</h3>
   <p>VAMÁV is a mobile-first web app for nervous-system regulation and somatic wellness. It recommends daily practices, in-person studios and places, and retreats, and lets you keep a journal and connect a wearable. Our Privacy Policy in Part 1 and our <a href="/consumer-health-data.html">VAMÁV: Consumer Health Data Privacy Policy</a> explain how we handle your information and are part of these Terms.</p>
@@ -422,15 +370,16 @@
     <div class="foot">
       <div>
         <a href="/">Home</a>
-        <a href="/support.html">Support</a>
+        <a href="mailto:support@vamav.app">Support</a>
         <a href="/privacy.html">Privacy Policy</a>
         <a href="/consumer-health-data.html">Consumer Health Data</a>
         <a href="/privacy.html#terms">Terms</a>
       </div>
+      <div class="appearance" role="group" aria-label="Appearance"></div>
     </div>
     <div class="fine">
-      <span class="mono">VAMÁV is a wellness tool, not a medical device.</span>
-      <span class="mono">© 2026 Somare LLC</span>
+      <span class="sc">VAMÁV is a wellness tool, not a medical device.</span>
+      <span class="sc">© 2026 Somare LLC</span>
     </div>
   </div>
 </footer>

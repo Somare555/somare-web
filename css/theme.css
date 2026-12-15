@@ -1,0 +1,81 @@
+/* Shared by every page of vamav.app: the app's type, palette and light mode.
+   Mirrors ~/somare-app css/theme.css, css/arch.css and css/light.css. When a
+   colour or face changes there, change it here.
+
+   Type (2026-12-14, tester feedback): Marcellus for headlines and numbers,
+   Figtree for everything read, nothing italic. 'Vamav Text' is Figtree drawn at
+   90%. Cormorant is for the wordmark only, Beau Rivage for script headings. */
+@font-face { font-family: 'Figtree'; font-weight: 400 700; font-display: swap; src: url(https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DaRvzig.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Figtree'; font-weight: 400 700; font-display: swap; src: url(https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4q9DaRvziissg.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Vamav Text'; font-weight: 400 700; font-display: swap; size-adjust: 90%; src: url(https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DaRvzig.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Vamav Text'; font-weight: 400 700; font-display: swap; size-adjust: 90%; src: url(https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4q9DaRvziissg.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+:root{
+  color-scheme:dark;
+  --v-navy:#0b0e1a; --v-velvet:#121726;
+  --v-aqua:#85CED1; --v-musk:#EC935E; --v-cloud:#F0EEE9;
+  --v-ember:#E8720C; --v-apricot:#F6CFAF; --v-delta:#C487AA;
+  /* the same colours as bare numbers, for tints: rgba(var(--v-ink),.1) */
+  --v-ink:240,238,233; --v-navy-rgb:11,14,26; --v-plum:107,52,83; --v-aqua-rgb:133,206,209;
+  --v-text:#F0EEE9; --v-muted:rgba(240,238,233,.78); --v-dim:rgba(240,238,233,.60);
+  --v-note:#A3DADD; /* descriptions and notes */
+  --v-hair:rgba(240,238,233,.12); --v-hair-2:rgba(240,238,233,.20);
+  --v-danger:#d96b5f; --v-scrim:rgba(5,7,13,.72);
+  --v-page-bg:radial-gradient(ellipse 90% 40% at 50% 0%,rgba(var(--v-plum),.45),transparent 70%),
+    linear-gradient(180deg,#0b0e1a 0%,#0e1322 50%,#1d1219 100%);
+  --v-panel-bg:radial-gradient(ellipse 80% 50% at 50% 0%,rgba(var(--v-plum),.55),transparent 70%),var(--v-velvet);
+  /* the same in both modes */
+  --v-grad:linear-gradient(90deg,#85CED1,#EC935E);
+  --v-grad-vert:linear-gradient(180deg,#85CED1,#EC935E);
+  --v-on-grad-text:#1a0f18;
+  --v-on-glow:0 0 28px -8px rgba(236,147,94,.65);
+  --v-pill:999px;
+  --head:"Marcellus",Georgia,serif;
+  --read:"Vamav Text","Figtree",system-ui,sans-serif;
+  --label:"Figtree",system-ui,sans-serif;
+  --mark:"Cormorant Garamond",Georgia,serif;
+  --script:"Beau Rivage",cursive;
+}
+
+/* Light: navy on warm paper. The Pantone accents are too pale to read as text
+   on it, so text takes a deeper shade; gradients and the arch sky keep theirs. */
+html[data-theme="light"]{
+  color-scheme:light;
+  --v-navy:#faf5ee; --v-velvet:#fffaf3;
+  --v-aqua:#17646b; --v-musk:#9a4519; --v-cloud:#171c30;
+  --v-apricot:#8e3f22; --v-delta:#84406a;
+  --v-ink:23,28,48; --v-navy-rgb:250,245,238; --v-plum:240,196,190; --v-aqua-rgb:23,100,107;
+  --v-text:#171c30; --v-muted:rgba(23,28,48,.82); --v-dim:rgba(23,28,48,.70);
+  --v-note:#1b5962;
+  --v-hair:rgba(23,28,48,.14); --v-hair-2:rgba(23,28,48,.26);
+  --v-danger:#a8362b; --v-scrim:rgba(23,28,48,.42);
+  --v-page-bg:radial-gradient(ellipse 90% 40% at 50% 0%,rgba(240,196,190,.45),transparent 70%),
+    linear-gradient(180deg,#faf5ee 0%,#faf3ea 50%,#f6e6da 100%);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--read);color:var(--v-text);font-size:19px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;background:var(--v-navy)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--v-page-bg)}
+a{color:inherit}
+em{font-style:normal}
+h1,h2,h3{font-family:var(--head);font-weight:400;font-synthesis:none}
+button,input{font-family:var(--read)}
+.sc{font-family:var(--label);font-size:14px;letter-spacing:.04em;color:var(--v-dim)}
+
+/* the mark (same construction as the app's .vmark); the ember moon is the only ember */
+.vmark{display:inline-flex;align-items:baseline;color:var(--v-text);line-height:1;text-decoration:none;white-space:nowrap}
+.vmark-v{font-family:var(--script);font-weight:400;font-size:2.1em;line-height:.8;-webkit-text-stroke:.012em var(--v-navy)}
+.vmark-rest{font-family:var(--mark);font-weight:300;font-size:1em;letter-spacing:.22em;margin:0 -.22em 0 -.06em}
+.vmark-moon{position:relative}
+.vmark-moon::after{content:"";position:absolute;left:.154em;bottom:.96em;width:.15em;height:.15em;border-radius:50%;box-shadow:.055em 0 0 0 var(--v-ember);transform:rotate(-18deg)}
+.vmark.small .vmark-rest{font-weight:400}
+
+/* Dark, Light, Automatic: the app's arch pills, in the footer (js/appearance.js) */
+.appearance{display:inline-flex;gap:8px;flex-wrap:wrap}
+.appearance button{min-height:44px;padding:0 16px;border-radius:22px 22px 4px 4px;cursor:pointer;border:1px solid var(--v-hair-2);background:transparent;color:var(--v-muted);
+  font-size:16px;transition:border-color .2s,color .2s}
+.appearance button:hover{border-color:rgba(var(--v-aqua-rgb),.55);color:var(--v-text)}
+.appearance button[aria-pressed="true"]{border-color:transparent;background:var(--v-grad);color:var(--v-on-grad-text);font-weight:500}
+.appearance button:focus-visible{outline:2px solid var(--v-aqua);outline-offset:3px}
