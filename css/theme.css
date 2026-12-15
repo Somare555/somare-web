@@ -79,3 +79,13 @@ button,input{font-family:var(--read)}
 .appearance button:hover{border-color:rgba(var(--v-aqua-rgb),.55);color:var(--v-text)}
 .appearance button[aria-pressed="true"]{border-color:transparent;background:var(--v-grad);color:var(--v-on-grad-text);font-weight:500}
 .appearance button:focus-visible{outline:2px solid var(--v-aqua);outline-offset:3px}
+
+/* The small sun or moon at the top right: it shows the look a tap switches to.
+   The icon is 16px; ::after gives it a 44px touch area. */
+.look-btn{position:relative;flex:none;width:16px;height:16px;border:0;background:none;color:var(--v-dim);cursor:pointer;transition:color .2s}
+.look-btn::after{content:"";position:absolute;inset:-14px}
+.look-btn:hover{color:var(--v-text)}
+.look-btn:focus-visible{outline:2px solid var(--v-aqua);outline-offset:5px;border-radius:50%}
+nav .look-btn svg{display:block;width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+nav .look-btn .moon,html[data-theme="light"] nav .look-btn .sun{display:none}
+html[data-theme="light"] nav .look-btn .moon{display:block}
