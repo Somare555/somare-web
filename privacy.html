@@ -35,7 +35,7 @@
   <h1>Privacy Policy and Terms and Conditions</h1>
   <h2 id="privacy">Part 1. Privacy Policy</h2>
   <p class="meta">Effective date: September 30, 2026</p>
-  <p class="meta">Last updated: November 17, 2026</p>
+  <p class="meta">Last updated: December 30, 2026</p>
   <h3 id="section-1">1. Who we are and what this policy covers</h3>
   <p>Somare LLC ("VAMÁV," “Somare”, "we," "us") runs VAMÁV, a mobile-first web app for nervous-system regulation and somatic wellness at vamav.app. VAMÁV recommends daily practices, in-person studios, places, and retreats. This policy explains what we collect, why, who receives it, and the choices you have. It applies to the VAMÁV app, somare.app, and emails we send from VAMÁV &lt;login@vamav.app&gt;.</p>
   <p>VAMÁV is currently in a private, invite-only preview. Some features described here are built but switched off, or planned for launch. We say so where that applies, and we will update this policy before any of them go live.</p>
@@ -129,7 +129,12 @@
   <p>VAMÁV never sends Garmin data, or information derived from it, to Claude or any other AI, even if you connect Claude. The same applies to data from Oura, Apple Health, and every other wearable.</p>
   <p>VAMÁV does not use Garmin data or information derived from it to train, evaluate, or improve AI models, and does not permit third parties receiving that information through VAMÁV to do so.</p>
   <h4>3.6 Location</h4>
-  <p>If you allow it, VAMÁV asks your browser for your location to sort places by distance. We ask only when you use that feature. Your coordinates stay in memory for that session only and are never stored or sent to our servers or anyone else. If you decline, distances are measured from Union Square, New York. When your location is shown on the map, the map tiles your browser downloads cover your approximate area, so the map tile provider (CARTO, using OpenStreetMap data) can infer a general area from those requests. We do not use geofencing.</p>
+  <p>Sharing your location is optional. Your device asks for your permission first. Once you have allowed it, VAMÁV may check your location again when a feature uses it. You can turn it off any time in your device or browser settings.</p>
+  <p><strong>What stays on your device.</strong> We use your location on your device to show distances, suggest nearby nature, and check whether you are at a studio we know right after a class.</p>
+  <p><strong>What is sent when you search for a place.</strong> When you type a studio or place name, we send what you typed to our server, along with your location rounded to about 1 km if you have allowed it. If you have not, we use the approximate city of your internet connection. Our server passes these to Google to find matching places near you. If Google is unavailable, we use Photon, a search service built on OpenStreetMap data. When you pick a place, we look up its street address with OpenStreetMap-based services (Photon or Nominatim) to put it on your map.</p>
+  <p><strong>What is sent when you look for nature near you.</strong> We send your location, rounded to about 100 meters, to our server. Outside the areas our own list covers, our server asks OpenStreetMap-based services, including Geoapify, about a wider area of about 5.5 km around you. They do not receive your location itself.</p>
+  <p><strong>What we keep.</strong> We do not save your device's location or your connection's approximate city. Places you add to VAMÁV, including their names, addresses and map pins, are saved with your account until you remove them or delete your account.</p>
+  <p>When you open a map, your browser downloads map images for the area shown, so the map provider, OpenStreetMap, can infer that general area. We do not use geofencing.</p>
   <h4>3.7 Retreat checkout demo</h4>
   <p>Retreat checkout is a demonstration. It asks for your name, email, and phone number, but nothing is charged and those details are not saved or sent.</p>
   <h4>3.8 Waitlist</h4>
@@ -174,8 +179,9 @@
     <li>Anthropic (Claude): only if you connect it, as described in section 3.5.</li>
   </ul>
   <h4>6.3 Resources your browser loads</h4>
-  <p>To display the app, your browser loads fonts from Google Fonts, the Leaflet map library from unpkg, and map tiles from CARTO using OpenStreetMap data. These providers receive your IP address and standard browser information when your browser requests these files. They do not receive your VAMÁV account or health data.</p>
-  <p>When you type a neighborhood, or a place’s address, to show it on the map, your browser looks it up with OpenStreetMap’s Nominatim service. Nominatim receives only that text, your IP address, and standard browser information, never the class, the service, or anything from your journal.</p>
+  <p>To display the app, your browser loads fonts from Google Fonts, the Leaflet map library from unpkg, and map images from OpenStreetMap. These providers receive your IP address and standard browser information when your browser requests these files. They do not receive your VAMÁV account or health data.</p>
+  <p>When you add a neighborhood, an address or a place, your browser may look it up with OpenStreetMap's Nominatim service. Nominatim receives only that text, your IP address, and standard browser information, never your health data or journal.</p>
+  <p>When you search for a place, our server sends the search to Google Maps Platform as described in section 3.6. We do not send Google your name, email, VAMÁV account, health data or journal with it. Google handles this information under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
   <h4>6.4 Partners and external links</h4>
   <ul>
     <li>Partner studios, spas, and retreats are independent businesses. Links to their websites are plain outbound links. Once you leave VAMÁV, their privacy policies apply.</li>
@@ -208,7 +214,8 @@
       <tr><td>Google Calendar access keys (encrypted)</td><td>Until you disconnect Google Calendar or delete your account</td></tr>
       <tr><td>Google Calendar event data</td><td>Never stored</td></tr>
       <tr><td>Breathwork reminders on your phone</td><td>14 days, cleared on sign-out</td></tr>
-      <tr><td>Location coordinates</td><td>Current session only, never stored</td></tr>
+      <tr><td>Your device's location</td><td>Current session only, never saved</td></tr>
+      <tr><td>Places you add, including map pins</td><td>Until you remove them or delete your account</td></tr>
       <tr><td>Uploaded document text</td><td>Never stored</td></tr>
       <tr><td>Retreat demo details</td><td>Never stored</td></tr>
       <tr><td>Waitlist email</td><td>Until you unsubscribe or ask us to delete it</td></tr>
@@ -250,7 +257,7 @@
   <p>We will never deny service, charge a different price, or give lower quality because you exercised a privacy right.</p>
   <h3 id="section-11">11. State-specific information</h3>
   <h4>California</h4>
-  <p>In the last 12 months we collected these categories under the California Consumer Privacy Act: identifiers (email, name, IP address, account ID); customer records (email; at launch, billing records); characteristics of protected classifications (age and sex from Oura); internet activity (in-app activity, session data); inferences (body read, emotional-release detection, recommendations); and sensitive personal information (health information including journal notes, menstrual data, account login credentials). We do not collect or store geolocation. Sources: you, your device, Oura, and Sahha AI compatible connectors when you connect them. Purposes: section 5. We disclosed these to the service providers and connected services in section 6 for business purposes. We have not sold or shared personal information, and have no actual knowledge of selling or sharing data of anyone under 16. We use sensitive personal information only for purposes permitted under the CCPA regulations, so the right to limit does not apply. We do not disclose personal information to third parties for their direct marketing (California Civil Code section 1798.83).</p>
+  <p>In the last 12 months we collected these categories under the California Consumer Privacy Act: identifiers (email, name, IP address, account ID); customer records (email; at launch, billing records); characteristics of protected classifications (age and sex from Oura); internet activity (in-app activity, session data); inferences (body read, emotional-release detection, recommendations); and sensitive personal information (health information including journal notes, menstrual data, account login credentials). If you allow it, we use your device's location, rounded as described in section 3.6, to answer a search. We do not store it. Sources: you, your device, Oura, and Sahha AI compatible connectors when you connect them. Purposes: section 5. We disclosed these to the service providers and connected services in section 6 for business purposes. We have not sold or shared personal information, and have no actual knowledge of selling or sharing data of anyone under 16. We use sensitive personal information only for purposes permitted under the CCPA regulations, so the right to limit does not apply. We do not disclose personal information to third parties for their direct marketing (California Civil Code section 1798.83).</p>
   <h4>Washington, Nevada, and Connecticut</h4>
   <p>See our <a href="/consumer-health-data.html">VAMÁV: Consumer Health Data Privacy Policy</a>.</p>
   <h4>Nevada</h4>
